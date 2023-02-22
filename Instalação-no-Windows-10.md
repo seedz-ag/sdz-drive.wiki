@@ -1,4 +1,7 @@
-# Requisitos
+# Requisitos de Hardware
+* 2MB de espaço de armazenamento
+* 20MB de memória
+
 ### Versões Suportadas 
 * Windows 10 Home
 * Windows 10 Mobile
