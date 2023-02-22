@@ -1,4 +1,8 @@
-# Requisitos
+# Requisitos de Hardware
+* 2MB de espaço de armazenamento
+* 20MB de memória
+
+# Supported Versions
 * Windows 8.1
 * Windows 8.1 Pro
 * Windows 8.1 Pro com Media Center
