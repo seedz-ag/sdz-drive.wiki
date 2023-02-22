@@ -7,10 +7,6 @@
 * Windows 7 Enterprise
 * Windows 7 Ultimate
 
-### Hardware
-* 2MB de espaço de armazenamento
-* 20MB de memória
-
 [KB976932](https://www.catalog.update.microsoft.com/Search.aspx?q=KB976932) - (Service Pack 1)
 
 [KB3125574](https://www.catalog.update.microsoft.com/Search.aspx?q=3125574) - ("Service Pack 2")
