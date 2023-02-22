@@ -14,3 +14,5 @@
 [Microsoft Visual C++ 2015-2019 Redistributable](https://support.microsoft.com/pt-br/topic/atualiza%C3%A7%C3%A3o-para-o-universal-c-runtime-no-windows-c0514201-7fe6-95a3-b0a5-287930f3560c)
 
 [.NET 6.0 Desktop Runtime](https://dotnet.microsoft.com/pt-br/download/dotnet/thank-you/runtime-desktop-6.0.14-windows-x64-installer?cid=getdotnetcore)
+
+[.NET 6.0 Dependencies](https://learn.microsoft.com/en-us/dotnet/core/install/windows?tabs=net60#dependencies)
