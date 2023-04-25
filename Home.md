@@ -1,4 +1,4 @@
-# Dor/necessidade/oportunidade encontrada?
+# Pain/need/opportunity encountered?
 The idea arose with the aim of facilitating the receipt of data within the Seedz environment, whether within or outside the structural pattern.
 This allows users to send, for example, notes in XMLs to be accounted for in some Seedz program. Or complementary data from some integration, such as a list of SKUs.
 
