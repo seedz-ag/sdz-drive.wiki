@@ -30,7 +30,7 @@ Transport files between partner and Seedz.
 * Historical transmission of files on first folder mapping
 * Transmission Queue
 
-# O que o Drive não é?
+# What is Drive not?
 * Its not active integration with the Agent.
 * Its not a data extractor.
 * Its not substitute for Agent.
